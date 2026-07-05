@@ -20,3 +20,4 @@ override.tf.json
 
 # direnv
 .envrc
+.agent-evidence/
